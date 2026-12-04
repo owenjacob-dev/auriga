@@ -6,8 +6,8 @@ organisation's three validators, from one screen.
 
 ![Auriga: adding three hosts, the live dashboard, a host's quorum and the upgrades screen](docs/demo.gif)
 
-> **Status:** release candidates for v1.0.0. The features below work and are tested against
-> stellar-core 30 in a Docker suite. Run the
+> **Status:** v1.0.0, the first stable release. The features below work and
+> are tested against stellar-core 30 in a Docker suite. Run the
 > [acceptance checklist](docs/acceptance.md) on testnet before trusting it
 > with a pubnet validator.
 
