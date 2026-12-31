@@ -71,7 +71,7 @@ func EnsureDir(dir string) error {
 		return err
 	}
 	if fi.Mode().Perm()&^DirMode != 0 {
-		return os.Chmod(dir, DirMode)
+		return os.Chmod(dir, DirMode) //nolint:gosec // a directory needs the execute bit
 	}
 	return nil
 }

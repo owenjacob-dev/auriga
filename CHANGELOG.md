@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Auriga is built with Go 1.27.5, which is now the minimum for building from
+  source, and its dependencies are updated.
+
 ## [1.0.0] - 2026-12-04
 
 ### Added

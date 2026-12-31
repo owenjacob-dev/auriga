@@ -16,13 +16,13 @@ discussion first.
 
 ## Development setup
 
-- Go 1.26 or later (no CGO).
+- Go 1.27.5 or later (no CGO).
 - Docker with Compose v2 for the integration suite.
 - Tools: `golangci-lint` v2 and `govulncheck`:
 
   ```sh
-  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
-  go install golang.org/x/vuln/cmd/govulncheck@v1.9.0
+  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0
+  go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
   ```
 
 ## Make targets

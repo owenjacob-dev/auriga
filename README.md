@@ -55,7 +55,7 @@ install -m 755 auriga ~/.local/bin/
 
 Each archive has an SPDX SBOM next to it (`*.sbom.spdx.json`).
 
-Or build from source, with Go 1.26 or later:
+Or build from source, with Go 1.27.5 or later:
 
 ```sh
 make build            # static binary at bin/auriga
