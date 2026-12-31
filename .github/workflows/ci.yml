@@ -24,13 +24,13 @@ jobs:
         run: go vet ./...
       - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
         with:
-          version: v2.15.0
+          version: v2.16.0
       - name: Unit and UI snapshot tests
         run: go test -race ./...
       - name: Secrets-leak test
         run: make test-secrets
       - name: govulncheck
-        run: go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...
       - name: Build static binary
         run: make build
 
@@ -76,8 +76,8 @@ jobs:
       # Only GitHub-owned actions may run in this repository (docs/decisions.md
       # "Repository settings"), so the release tools are built from source at
       # pinned versions, verified against the Go checksum database.
-      # GoReleaser and cosign need a newer Go than go.mod's, so only this step
-      # may fetch one; the release binaries are still built with go.mod's.
+      # These tools may need a newer Go than go.mod's, so only this step may
+      # fetch one; the release binaries are still built with go.mod's.
       - name: Install GoReleaser, syft and cosign
         env:
           GOTOOLCHAIN: auto
